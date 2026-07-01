@@ -42,3 +42,6 @@ streamlit run streamlit\_chat.py
 
 ```
 
+## Demo
+
+![Demo](images/demo.png)
